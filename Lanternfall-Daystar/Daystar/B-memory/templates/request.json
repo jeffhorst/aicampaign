@@ -1,0 +1,14 @@
+{
+  "requestId": "link-a",
+  "baseRevision": 4,
+  "role": "pf-companions",
+  "visibility": "actor",
+  "facts": [
+    "Mauve heard the order to hold the stairs.",
+    "Mauve sees a runner."
+  ],
+  "task": "Choose a defensive position.",
+  "limits": [
+    "Do not move the hero."
+  ]
+}

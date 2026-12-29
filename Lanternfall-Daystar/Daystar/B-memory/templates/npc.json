@@ -1,0 +1,24 @@
+{
+  "id": "mauve",
+  "name": "Mauve Half-Blooded",
+  "tier": "companion",
+  "want": "Find safe rooms for travelers",
+  "voice": "mauve-low",
+  "beliefIds": [
+    "morrow-cut"
+  ],
+  "memoryIds": [
+    "west-bridge"
+  ],
+  "boundary": "No forced captivity",
+  "location": "west-arch",
+  "history": [
+    "Grew up as Nuim\u2019s older sister in Bellwater"
+  ],
+  "bonds": [
+    "Nuim",
+    "Sonya",
+    "Quinn"
+  ],
+  "tactics": "Scout and flank, check traps with masterwork tools"
+}

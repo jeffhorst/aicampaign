@@ -1,0 +1,1 @@
+{"version":3,"file":"TacticalBoardPanel.d.ts","sourceRoot":"","sources":["../../src/components/TacticalBoardPanel.tsx"],"names":[],"mappings":"AAoBA,UAAU,KAAK;IACb,QAAQ,CAAC,UAAU,EAAE,MAAM,CAAC;IAC5B,QAAQ,CAAC,QAAQ,EAAE,MAAM,CAAC;IAC1B,QAAQ,CAAC,WAAW,EAAE,OAAO,CAAC;CAC/B;AA4BD,wBAAgB,kBAAkB,CAAC,EAAE,UAAU,EAAE,QAAQ,EAAE,WAAW,EAAE,EAAE,KAAK,+BAmmB9E"}

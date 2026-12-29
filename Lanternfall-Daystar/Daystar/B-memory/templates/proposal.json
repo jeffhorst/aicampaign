@@ -1,0 +1,23 @@
+{
+  "requestId": "link-a",
+  "baseRevision": 4,
+  "public": [
+    "Mauve takes the landing."
+  ],
+  "actorObservations": [],
+  "gmNotes": [],
+  "changes": [
+    {
+      "kind": "move",
+      "entity": "mauve",
+      "reason": "Guard the stairs",
+      "data": {
+        "to": "landing"
+      }
+    }
+  ],
+  "evidence": [
+    "Order at revision 4"
+  ],
+  "unresolved": []
+}

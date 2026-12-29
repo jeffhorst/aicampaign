@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "edition": "PF1e",
+  "campaign": "story-driven-sandbox",
+  "modes": [
+    "original",
+    "supplied-adventure",
+    "custom",
+    "mixed"
+  ],
+  "simulation": "narrative",
+  "control": {
+    "hero": "player",
+    "companions": "loyal-autonomous-with-orders",
+    "acquisition": [
+      "authored",
+      "generated",
+      "recruited"
+    ],
+    "nuim": "player",
+    "mauve": "ai",
+    "quinn": "ai",
+    "sonya": "ai"
+  },
+  "difficulty": {
+    "death": "standard",
+    "tactics": "competent",
+    "balance": "party-aware"
+  },
+  "allowedPacks": [
+    "core-pf1",
+    "unchained-rogue",
+    "portfolio-grants",
+    "bellwater-campaign"
+  ],
+  "approvedExceptions": [],
+  "adjudication": "rule-of-cool-with-disclosure",
+  "rollVisibility": "all-mechanics",
+  "playerDice": "physical-camera",
+  "cameraFallback": "manual-face",
+  "npcDice": "digital-audited",
+  "xp": {
+    "style": "hybrid",
+    "track": "medium",
+    "bonusPercentOfAPLPool": 25
+  },
+  "wealth": "heroic-above-guideline",
+  "resources": {
+    "arrows": true,
+    "rations": true,
+    "water": true,
+    "load": true,
+    "coinMass": true,
+    "light": true,
+    "components": true,
+    "fatigue": true,
+    "travel": true,
+    "time": true,
+    "weather": true,
+    "mounts": true,
+    "containers": true,
+    "currency": true,
+    "crafting": true
+  },
+  "presentation": {
+    "gridFeet": 5,
+    "mode": "isometric-2.5d",
+    "input": [
+      "voice",
+      "text"
+    ],
+    "cinematic": true,
+    "subtitles": true
+  },
+  "runtime": {
+    "bind": "127.0.0.1",
+    "lanOptIn": true,
+    "cloudEnabled": false,
+    "dailyLimitCents": 0,
+    "monthlyLimitCents": 0,
+    "retainCameraFrames": false,
+    "retainMicAudio": false,
+    "prefetchPaid": false,
+    "models": {
+      "local": null,
+      "premium": null
+    }
+  },
+  "campaignId": "bellwater",
+  "partyLockedAtStart": true,
+  "startLevel": 2,
+  "sourcePolicy": "Allow the exact imported choices, even from supplements. Enable additional books on request.",
+  "heroId": "nuim",
+  "pronunciation": {
+    "Nuim": "new 'EAM",
+    "Sonya": "Son 'ya"
+  },
+  "mode": "original",
+  "levelGoal": 20,
+  "defaultSlot": "daystar-one",
+  "gearPolicy": {
+    "targetPercent": [
+      150,
+      200
+    ],
+    "cap": false,
+    "signatureWeaponOutsideBudget": true,
+    "essentialsGuaranteed": true,
+    "scaleToCancelGear": false
+  }
+}

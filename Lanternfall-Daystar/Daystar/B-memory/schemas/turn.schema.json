@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "turn",
+  "type": "object",
+  "properties": {
+    "baseRevision": {
+      "type": "integer",
+      "minimum": -1
+    },
+    "token": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,47}$"
+    },
+    "player": {
+      "type": "object",
+      "properties": {
+        "scene": {
+          "type": "string",
+          "minLength": 1
+        },
+        "next": {
+          "type": "string",
+          "minLength": 1
+        },
+        "elapsedSeconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "party": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]{0,47}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "role": {
+                "enum": [
+                  "hero",
+                  "ally"
+                ]
+              },
+              "hp": {
+                "type": "integer"
+              },
+              "maxHp": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "xp": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "role",
+              "hp",
+              "maxHp",
+              "xp"
+            ],
+            "additionalProperties": true
+          },
+          "contains": {
+            "type": "object",
+            "properties": {
+              "role": {
+                "const": "hero"
+              }
+            },
+            "required": [
+              "role"
+            ],
+            "additionalProperties": true
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        "lots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]{0,47}$"
+              },
+              "owner": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9-]{0,47}$"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "unit": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "owner",
+              "count",
+              "unit"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "pending": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]{0,47}$"
+                },
+                "actor": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]{0,47}$"
+                },
+                "dice": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "integer",
+                    "minimum": 2,
+                    "maximum": 100
+                  }
+                },
+                "stakes": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "id",
+                "actor",
+                "dice",
+                "stakes"
+              ],
+              "additionalProperties": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "receipts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "journal": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "scene",
+        "next",
+        "elapsedSeconds",
+        "party",
+        "lots",
+        "pending",
+        "receipts",
+        "journal"
+      ],
+      "additionalProperties": false
+    },
+    "gm": {
+      "type": "object",
+      "properties": {
+        "truths": {
+          "type": "array",
+          "items": {}
+        },
+        "clocks": {
+          "type": "array",
+          "items": {}
+        },
+        "threads": {
+          "type": "array",
+          "items": {}
+        },
+        "awards": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "handoff": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "truths",
+        "clocks",
+        "threads",
+        "awards",
+        "handoff"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "baseRevision",
+    "token",
+    "player",
+    "gm"
+  ],
+  "additionalProperties": false
+}

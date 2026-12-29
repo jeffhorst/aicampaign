@@ -1,0 +1,11 @@
+# The Swallows of Bellwater · Begin play
+
+The party and campaign are already chosen. Skip character creation, recruitment, the generic introduction and any preference survey. Default to a heroic original setting with the imported faiths, medium PF1e progression, full receipts, no extra paid services, physical dice for Nuim and logged digital dice for everyone else. The game begins at level 2 with 2,000 XP per adventurer. Preserve the four at full share.
+
+1. Read Party/Company.md, Party/At-the-table.md, Party/Mechanics.md and the applicable private material in Campaign. All six relationships and the rescue at Morrow Cut predate play. The portraits are usable assets. Do not make the player read the GM files.
+2. For a fresh start use B-memory/templates/quick-start.json without changes. Run `py tools/table.py init daystar-one B-memory/templates/quick-start.json` from the root with Python 3.10+. If the slot exists, resume or choose a fresh one when explicitly restarting. Never reset an existing save. No Python means use numbered JSON saves per B-memory/SAVES.md.
+3. Open with one sentence confirming “You play Nuim Daystar, pronounced new 'EAM. I play Mauve, Quinn, Sonya and the world.” Invite “pause” or “skip” at any time. Go directly to Campaign/OPENING.md. Do not ask for a campaign type, hero name, romance preference or companion selection.
+4. Keep a record of relationships as they change. Vary the cadence of easy and demanding scenes. Deliver the opening kit, later equipment choices and privately tracked story promises in play. Never turn combat difficulty up to erase earned power.
+5. Default death rules remain standard PF1e. Tactics begin competent. Encounter balance begins party-aware with frequent decisive wins. The player can adjust these axes independently. Use explicit, prospective house rulings. On defeat allow real rescue, escape and return options when available. Never spend the hero’s resources automatically.
+
+Only if the player expressly asks for a different campaign, offer creation, original world, supplied module or custom setting per B-memory/IMPORT.md. Create a different slot and new campaign profile. Never transplant the Daystar party or its GM secrets to another world without permission.

@@ -1,0 +1,482 @@
+{
+  "actor": {
+    "id": "sonya",
+    "role": "ally",
+    "name": "Sonya of Sarenrae",
+    "controller": "AI",
+    "portrait": "Party/Avatars/Sonya.png",
+    "sourceName": "Sonya of Sarenrae",
+    "ancestry": "human",
+    "age": 18,
+    "appearance": {
+      "gender": "Female",
+      "age": "18",
+      "hair": "Strawberry",
+      "eyes": "Green",
+      "skin": "Pale",
+      "height": "5' 4\"",
+      "weight": "140 lb."
+    },
+    "deity": "Sarenrae",
+    "alignment": "Neutral Good",
+    "level": 2,
+    "className": "Cleric",
+    "hp": 18,
+    "maxHp": 18,
+    "xp": 2000,
+    "ac": 16,
+    "touch": 12,
+    "flatFooted": 14,
+    "saves": {
+      "Fort": 4,
+      "Ref": 2,
+      "Will": 7
+    },
+    "initiative": 2,
+    "bab": 1,
+    "cmb": 3,
+    "cmd": 15,
+    "speedFeet": 20,
+    "baseSpeedFeet": 30,
+    "baselineLoad": {
+      "carried": "74.5",
+      "encumstr": "14",
+      "light": "58",
+      "medium": "116",
+      "heavy": "175",
+      "level": "Medium Load"
+    },
+    "armorPenalty": -3,
+    "scores": {
+      "Strength": 14,
+      "Dexterity": 14,
+      "Constitution": 12,
+      "Intelligence": 14,
+      "Wisdom": 18,
+      "Charisma": 17
+    },
+    "languages": [
+      "Celestial",
+      "Common",
+      "Draconic"
+    ],
+    "feats": [
+      "Extra Channel",
+      "Selective Channeling"
+    ],
+    "traits": [
+      "Envoy of Healing",
+      "Merciful Scimitar"
+    ],
+    "features": [
+      "Aura (Ex)",
+      "Cleric Domain (Glory)",
+      "Cleric Domain (Sun)",
+      "Cold weather outfit",
+      "Spontaneous Casting",
+      "Cleric Channel Positive Energy 1d6 (8/day, DC 14) (Su)",
+      "Sun's Blessing (Su)"
+    ],
+    "skills": {
+      "Acrobatics": {
+        "ranks": 0,
+        "total": -1,
+        "trainedOnly": false,
+        "conditional": "Speed greater/less than 30 ft.: -4 to jump"
+      },
+      "Appraise": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Bluff": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Climb": {
+        "ranks": 0,
+        "total": -1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Diplomacy": {
+        "ranks": 2,
+        "total": 8,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Disable Device": {
+        "ranks": 0,
+        "total": -3,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Disguise": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Escape Artist": {
+        "ranks": 0,
+        "total": -1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Fly": {
+        "ranks": 0,
+        "total": -1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Handle Animal": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Heal": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Intimidate": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Knowledge (planes)": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Knowledge (religion)": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Linguistics": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Perception": {
+        "ranks": 0,
+        "total": 4,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Ride": {
+        "ranks": 0,
+        "total": -1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Sense Motive": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Sleight of Hand": {
+        "ranks": 0,
+        "total": -1,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Spellcraft": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Stealth": {
+        "ranks": 0,
+        "total": -1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Survival": {
+        "ranks": 0,
+        "total": 4,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Swim": {
+        "ranks": 0,
+        "total": -1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Use Magic Device": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": true,
+        "conditional": ""
+      }
+    },
+    "attacks": [
+      {
+        "name": "Scimitar",
+        "attack": "+3",
+        "damage": "1d6+2",
+        "crit": "18-20/×2",
+        "equipped": "mainhand"
+      },
+      {
+        "name": "Unarmed strike",
+        "attack": "+3",
+        "damage": "1d3+2 nonlethal",
+        "crit": "×2"
+      },
+      {
+        "name": "Light crossbow",
+        "attack": "+3",
+        "damage": "1d8",
+        "crit": "19-20/×2"
+      }
+    ],
+    "prepared": [
+      {
+        "name": "Bless",
+        "level": "1",
+        "dc": "15",
+        "castsleft": "1",
+        "casterlevel": "2",
+        "save": "none",
+        "duration": "1 min./level",
+        "range": "50 ft."
+      },
+      {
+        "name": "Create Water",
+        "level": "0",
+        "dc": "14",
+        "casterlevel": "2",
+        "save": "none",
+        "duration": "instantaneous",
+        "range": "close (25 + 5 ft./2 levels)"
+      },
+      {
+        "name": "Protection from Evil",
+        "level": "1",
+        "dc": "15",
+        "castsleft": "1",
+        "casterlevel": "2",
+        "save": "Will negates (harmless)",
+        "duration": "1 min./level (D)",
+        "range": "touch"
+      },
+      {
+        "name": "Purify Food and Drink",
+        "level": "0",
+        "dc": "14",
+        "casterlevel": "2",
+        "save": "DC 14 Will negates (object)",
+        "duration": "instantaneous",
+        "range": "10 ft."
+      },
+      {
+        "name": "Read Magic",
+        "level": "0",
+        "dc": "14",
+        "casterlevel": "2",
+        "duration": "10 min./level",
+        "range": "personal"
+      },
+      {
+        "name": "Shield of Faith",
+        "level": "1",
+        "dc": "15",
+        "castsleft": "1",
+        "casterlevel": "2",
+        "save": "Will negates (harmless)",
+        "duration": "1 min./level",
+        "range": "touch"
+      },
+      {
+        "name": "Sign of the Dawnflower",
+        "level": "0",
+        "dc": "14",
+        "casterlevel": "2",
+        "save": "none",
+        "duration": "1 hour/level",
+        "range": "medium (100 ft. + 10 ft./level)"
+      },
+      {
+        "name": "Sun Metal",
+        "level": "1",
+        "dc": "15",
+        "castsleft": "1",
+        "casterlevel": "2",
+        "save": "DC 15 Fortitude negates (object)",
+        "duration": "1 round/level (see text)",
+        "range": "touch"
+      }
+    ],
+    "conditions": [],
+    "uses": {
+      "Cleric Channel Positive Energy 1d6 (8/day, DC 14) (Su)": {
+        "left": 8,
+        "max": 8,
+        "refresh": "daily"
+      },
+      "Touch of Glory +2 (7/day) (Sp)": {
+        "left": 7,
+        "max": 7,
+        "refresh": "daily"
+      }
+    },
+    "overrides": [],
+    "domains": [
+      "Sun",
+      "Glory"
+    ]
+  },
+  "lots": [
+    {
+      "id": "sonya-backpack",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Backpack",
+      "massHundredthsLbEach": 200
+    },
+    {
+      "id": "sonya-bedroll",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Bedroll",
+      "massHundredthsLbEach": 500
+    },
+    {
+      "id": "sonya-belt-pouch",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Belt pouch",
+      "massHundredthsLbEach": 50
+    },
+    {
+      "id": "sonya-blanket-winter",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Blanket, winter",
+      "massHundredthsLbEach": 300
+    },
+    {
+      "id": "sonya-chain-shirt",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Chain shirt",
+      "massHundredthsLbEach": 2500
+    },
+    {
+      "id": "sonya-cold-weather-outfit",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Cold weather outfit",
+      "massHundredthsLbEach": 700
+    },
+    {
+      "id": "sonya-crossbow-bolts",
+      "owner": "sonya",
+      "count": 10,
+      "unit": "Crossbow bolts",
+      "massHundredthsLbEach": 10
+    },
+    {
+      "id": "sonya-flint-and-steel",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Flint and steel",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "sonya-holy-symbol-wooden-sarenrae",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Holy symbol, wooden (Sarenrae)",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "sonya-holy-text-sarenrae",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Holy text (Sarenrae)",
+      "massHundredthsLbEach": 100
+    },
+    {
+      "id": "sonya-light-crossbow",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Light crossbow",
+      "massHundredthsLbEach": 400
+    },
+    {
+      "id": "sonya-scimitar",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Scimitar",
+      "massHundredthsLbEach": 400
+    },
+    {
+      "id": "sonya-soap",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Soap",
+      "massHundredthsLbEach": 50
+    },
+    {
+      "id": "sonya-spell-component-pouch",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Spell component pouch",
+      "massHundredthsLbEach": 200
+    },
+    {
+      "id": "sonya-trail-rations",
+      "owner": "sonya",
+      "count": 10,
+      "unit": "Trail rations",
+      "massHundredthsLbEach": 100
+    },
+    {
+      "id": "sonya-traveler-s-outfit",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Traveler's outfit",
+      "massHundredthsLbEach": 500
+    },
+    {
+      "id": "sonya-waterskin",
+      "owner": "sonya",
+      "count": 1,
+      "unit": "Waterskin",
+      "massHundredthsLbEach": 400
+    },
+    {
+      "id": "sonya-gp",
+      "owner": "sonya",
+      "count": 23,
+      "unit": "gp",
+      "massHundredthsLbEach": 2
+    },
+    {
+      "id": "sonya-sp",
+      "owner": "sonya",
+      "count": 2,
+      "unit": "sp",
+      "massHundredthsLbEach": 2
+    }
+  ],
+  "origin": {
+    "file": "Sonya of Sarenrae (Son 'ya).por",
+    "sha256": "2f6b5ef64ee7451502307b68320009e80b952e31d9b5d89bd0fddc94c3caa8fd"
+  }
+}

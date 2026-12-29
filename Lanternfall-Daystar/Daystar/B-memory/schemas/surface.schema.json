@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "surface",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,47}$"
+    },
+    "x": {
+      "type": "integer"
+    },
+    "y": {
+      "type": "integer"
+    },
+    "zFeet": {
+      "type": "integer"
+    },
+    "terrain": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,47}$"
+    },
+    "moveCost": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,47}$"
+          },
+          "kind": {
+            "enum": [
+              "flat",
+              "door",
+              "stair",
+              "ladder",
+              "drop",
+              "flight",
+              "ramp",
+              "portal"
+            ]
+          },
+          "blocked": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "to",
+          "kind",
+          "blocked"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "revealed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "id",
+    "x",
+    "y",
+    "zFeet",
+    "terrain",
+    "moveCost",
+    "edges",
+    "revealed"
+  ],
+  "additionalProperties": false
+}

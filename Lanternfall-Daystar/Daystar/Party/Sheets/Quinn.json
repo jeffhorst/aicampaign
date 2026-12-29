@@ -1,0 +1,555 @@
+{
+  "actor": {
+    "id": "quinn",
+    "role": "ally",
+    "name": "Quinn Cooper",
+    "controller": "AI",
+    "portrait": "Party/Avatars/Quinn.png",
+    "sourceName": "Quinn",
+    "ancestry": "human",
+    "age": 18,
+    "appearance": {
+      "gender": "Male",
+      "age": "18",
+      "hair": "Black",
+      "eyes": "Brown",
+      "skin": "Tan",
+      "height": "5' 10\"",
+      "weight": "160 lb."
+    },
+    "deity": "Nethys",
+    "alignment": "Neutral Good",
+    "level": 2,
+    "className": "Wizard",
+    "hp": 16,
+    "maxHp": 16,
+    "xp": 2000,
+    "ac": 13,
+    "touch": 13,
+    "flatFooted": 10,
+    "saves": {
+      "Fort": 3,
+      "Ref": 3,
+      "Will": 5
+    },
+    "initiative": 3,
+    "bab": 1,
+    "cmb": 3,
+    "cmd": 16,
+    "speedFeet": 30,
+    "baseSpeedFeet": 30,
+    "baselineLoad": {
+      "carried": "49.62",
+      "encumstr": "14",
+      "light": "58",
+      "medium": "116",
+      "heavy": "175",
+      "level": "Light Load"
+    },
+    "armorPenalty": 0,
+    "scores": {
+      "Strength": 14,
+      "Dexterity": 17,
+      "Constitution": 14,
+      "Intelligence": 18,
+      "Wisdom": 14,
+      "Charisma": 12
+    },
+    "languages": [
+      "Celestial",
+      "Common",
+      "Draconic",
+      "Dwarven",
+      "Elven"
+    ],
+    "feats": [
+      "Combat Casting",
+      "Magical Aptitude",
+      "Scribe Scroll"
+    ],
+    "traits": [
+      "Magic is Life",
+      "Resilient"
+    ],
+    "features": [
+      "Arcane Bond (Quarterstaff) (1/day) (Sp)",
+      "Cold weather outfit",
+      "Hand of the Apprentice (Su)"
+    ],
+    "skills": {
+      "Acrobatics": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Appraise": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Bluff": {
+        "ranks": 0,
+        "total": 1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Climb": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Diplomacy": {
+        "ranks": 0,
+        "total": 1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Disable Device": {
+        "ranks": 0,
+        "total": 1,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Disguise": {
+        "ranks": 0,
+        "total": 1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Escape Artist": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Fly": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Handle Animal": {
+        "ranks": 0,
+        "total": 1,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Heal": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Intimidate": {
+        "ranks": 0,
+        "total": 1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Knowledge (arcana)": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Knowledge (dungeoneering)": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Knowledge (engineering)": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Knowledge (history)": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Knowledge (nobility)": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Knowledge (planes)": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Linguistics": {
+        "ranks": 0,
+        "total": 4,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Perception": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Ride": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Sense Motive": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Sleight of Hand": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Spellcraft": {
+        "ranks": 2,
+        "total": 11,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Stealth": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Survival": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Swim": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Use Magic Device": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": true,
+        "conditional": ""
+      }
+    },
+    "attacks": [
+      {
+        "name": "Dagger",
+        "attack": "+3",
+        "damage": "1d4+2",
+        "crit": "19-20/×2"
+      },
+      {
+        "name": "Quarterstaff",
+        "attack": "+3",
+        "damage": "1d6+3",
+        "crit": "×2",
+        "equipped": "bothhands"
+      },
+      {
+        "name": "Light crossbow",
+        "attack": "+4",
+        "damage": "1d8",
+        "crit": "19-20/×2"
+      }
+    ],
+    "prepared": [
+      {
+        "name": "Burning Hands",
+        "level": "1",
+        "dc": "15",
+        "castsleft": "1",
+        "casterlevel": "2",
+        "save": "DC 15 Reflex half",
+        "duration": "instantaneous",
+        "range": "15 ft."
+      },
+      {
+        "name": "Detect Magic",
+        "level": "0",
+        "dc": "14",
+        "casterlevel": "2",
+        "save": "none",
+        "duration": "concentration, up to 1 min./level (D)",
+        "range": "60 ft."
+      },
+      {
+        "name": "Disrupt Undead",
+        "level": "0",
+        "dc": "14",
+        "casterlevel": "2",
+        "save": "none",
+        "duration": "instantaneous",
+        "range": "close (25 + 5 ft./2 levels)"
+      },
+      {
+        "name": "Mage Armor",
+        "level": "1",
+        "dc": "15",
+        "castsleft": "1",
+        "casterlevel": "2",
+        "save": "Will negates (harmless)",
+        "duration": "1 hour/level (D)",
+        "range": "touch"
+      },
+      {
+        "name": "Magic Missile",
+        "level": "1",
+        "dc": "15",
+        "castsleft": "1",
+        "casterlevel": "2",
+        "save": "none",
+        "duration": "instantaneous",
+        "range": "medium (100 + 10 ft./level)"
+      },
+      {
+        "name": "Prestidigitation",
+        "level": "0",
+        "dc": "14",
+        "casterlevel": "2",
+        "save": "see text",
+        "duration": "1 hour",
+        "range": "10 ft."
+      },
+      {
+        "name": "Read Magic",
+        "level": "0",
+        "dc": "14",
+        "casterlevel": "2",
+        "duration": "10 min./level",
+        "range": "personal"
+      }
+    ],
+    "conditions": [],
+    "uses": {
+      "Hand of the Apprentice": {
+        "left": 7,
+        "max": 7,
+        "refresh": "daily"
+      },
+      "Arcane Bond (Quarterstaff) (1/day) (Sp)": {
+        "left": 1,
+        "max": 1,
+        "refresh": "daily"
+      },
+      "Wand of magic missile": {
+        "left": 50,
+        "max": 50,
+        "refresh": "charges"
+      }
+    },
+    "overrides": [
+      "Universalist selected. No specialist spell slots or opposition schools."
+    ],
+    "arcaneSchool": "Universalist",
+    "oppositionSchools": [],
+    "schoolSlots": 0,
+    "bond": "Quarterstaff",
+    "levelOneBook": [
+      "Burning Hands",
+      "Endure Elements",
+      "Floating Disk",
+      "Grease",
+      "Identify",
+      "Mage Armor",
+      "Magic Missile",
+      "Ray of Enfeeblement",
+      "Shield"
+    ]
+  },
+  "lots": [
+    {
+      "id": "quinn-backpack",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Backpack",
+      "massHundredthsLbEach": 200
+    },
+    {
+      "id": "quinn-bedroll",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Bedroll",
+      "massHundredthsLbEach": 500
+    },
+    {
+      "id": "quinn-belt-pouch",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Belt pouch",
+      "massHundredthsLbEach": 50
+    },
+    {
+      "id": "quinn-blanket-winter",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Blanket, winter",
+      "massHundredthsLbEach": 300
+    },
+    {
+      "id": "quinn-cold-weather-outfit",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Cold weather outfit",
+      "massHundredthsLbEach": 700
+    },
+    {
+      "id": "quinn-crossbow-bolts",
+      "owner": "quinn",
+      "count": 20,
+      "unit": "Crossbow bolts",
+      "massHundredthsLbEach": 10
+    },
+    {
+      "id": "quinn-dagger",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Dagger",
+      "massHundredthsLbEach": 100
+    },
+    {
+      "id": "quinn-flint-and-steel",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Flint and steel",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "quinn-ink-black",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Ink, black",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "quinn-inkpen",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Inkpen",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "quinn-light-crossbow",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Light crossbow",
+      "massHundredthsLbEach": 400
+    },
+    {
+      "id": "quinn-quarterstaff",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Quarterstaff",
+      "massHundredthsLbEach": 400
+    },
+    {
+      "id": "quinn-soap",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Soap",
+      "massHundredthsLbEach": 50
+    },
+    {
+      "id": "quinn-spell-component-pouch",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Spell component pouch",
+      "massHundredthsLbEach": 200
+    },
+    {
+      "id": "quinn-trail-rations",
+      "owner": "quinn",
+      "count": 10,
+      "unit": "Trail rations",
+      "massHundredthsLbEach": 100
+    },
+    {
+      "id": "quinn-waterskin",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Waterskin",
+      "massHundredthsLbEach": 400
+    },
+    {
+      "id": "quinn-wizard-starting-spellbook",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Wizard Starting Spellbook",
+      "massHundredthsLbEach": 300
+    },
+    {
+      "id": "quinn-oil-of-shillelagh",
+      "owner": "quinn",
+      "count": 2,
+      "unit": "Oil of shillelagh",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "quinn-potion-of-aid",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Potion of aid",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "quinn-potion-of-cure-light-wounds",
+      "owner": "quinn",
+      "count": 2,
+      "unit": "Potion of cure light wounds",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "quinn-potion-of-restoration-lesser",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Potion of restoration, lesser",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "quinn-scroll-of-comprehend-languages-feather-f",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Scroll of comprehend languages, feather fall",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "quinn-wand-of-magic-missile",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "Wand of magic missile",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "quinn-gp",
+      "owner": "quinn",
+      "count": 80,
+      "unit": "gp",
+      "massHundredthsLbEach": 2
+    },
+    {
+      "id": "quinn-sp",
+      "owner": "quinn",
+      "count": 1,
+      "unit": "sp",
+      "massHundredthsLbEach": 2
+    }
+  ],
+  "origin": {
+    "file": "Quinn Cooper.por",
+    "sha256": "53936df6cf071ff5be4420d193e603f7a2569bb1d90b253171f6d34c0d481190"
+  }
+}

@@ -1,0 +1,1983 @@
+{
+  "baseRevision": -1,
+  "token": "bellwater-start",
+  "player": {
+    "scene": "Bellwater • The west arch, at dusk",
+    "next": "Mauve has the gate key. A dead soldier is crossing the bridge. What do you do, Nuim?",
+    "elapsedSeconds": 0,
+    "party": [
+      {
+        "id": "nuim",
+        "role": "hero",
+        "name": "Nuim Daystar",
+        "controller": "human",
+        "portrait": "Party/Avatars/Nuim.png",
+        "sourceName": "Nuim Daystar (New 'EAM)",
+        "ancestry": "human",
+        "age": 18,
+        "appearance": {
+          "gender": "Male",
+          "age": "18",
+          "hair": "Blonde",
+          "eyes": "Blue",
+          "skin": "Tan",
+          "height": "6' 2\"",
+          "weight": "210 lb."
+        },
+        "deity": "Sarenrae",
+        "alignment": "Lawful Good",
+        "level": 2,
+        "className": "Paladin",
+        "hp": 24,
+        "maxHp": 24,
+        "xp": 2000,
+        "ac": 17,
+        "touch": 11,
+        "flatFooted": 16,
+        "saves": {
+          "Fort": 8,
+          "Ref": 4,
+          "Will": 8
+        },
+        "initiative": 1,
+        "bab": 2,
+        "cmb": 6,
+        "cmd": 17,
+        "speedFeet": 20,
+        "baseSpeedFeet": 30,
+        "baselineLoad": {
+          "carried": "92",
+          "encumstr": "18",
+          "light": "100",
+          "medium": "200",
+          "heavy": "300",
+          "level": "Light Load"
+        },
+        "armorPenalty": -3,
+        "scores": {
+          "Strength": 18,
+          "Dexterity": 12,
+          "Constitution": 14,
+          "Intelligence": 14,
+          "Wisdom": 14,
+          "Charisma": 17
+        },
+        "languages": [
+          "Celestial",
+          "Common",
+          "Draconic"
+        ],
+        "feats": [
+          "Power Attack -1/+2",
+          "Weapon Focus (Greatsword)"
+        ],
+        "traits": [
+          "Cleansing Light",
+          "Honest"
+        ],
+        "features": [
+          "Aura of Good (Ex)",
+          "Cold weather outfit",
+          "Lay on Hands (1d6 hit points, 4/day) (Su)",
+          "Detect Evil (At will) (Sp)",
+          "Smite Evil (1/day) (Su)"
+        ],
+        "skills": {
+          "Acrobatics": {
+            "ranks": 0,
+            "total": -2,
+            "trainedOnly": false,
+            "conditional": "Speed greater/less than 30 ft.: -4 to jump"
+          },
+          "Appraise": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Bluff": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Climb": {
+            "ranks": 0,
+            "total": 1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Diplomacy": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": false,
+            "conditional": "Honest: Additional +1 trait bonus to influence friendly or helpful creatures"
+          },
+          "Disable Device": {
+            "ranks": 0,
+            "total": -4,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Disguise": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Escape Artist": {
+            "ranks": 0,
+            "total": -2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Fly": {
+            "ranks": 0,
+            "total": -2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Handle Animal": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Heal": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Intimidate": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Knowledge (religion)": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Linguistics": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Perception": {
+            "ranks": 2,
+            "total": 4,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Ride": {
+            "ranks": 0,
+            "total": -2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Sense Motive": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Sleight of Hand": {
+            "ranks": 0,
+            "total": -2,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Spellcraft": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Stealth": {
+            "ranks": 0,
+            "total": -2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Survival": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Swim": {
+            "ranks": 0,
+            "total": 1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Use Magic Device": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": true,
+            "conditional": ""
+          }
+        },
+        "attacks": [
+          {
+            "name": "Masterwork greatsword",
+            "attack": "+8",
+            "damage": "2d6+6",
+            "crit": "19-20/×2",
+            "equipped": "bothhands"
+          },
+          {
+            "name": "Unarmed strike",
+            "attack": "+6",
+            "damage": "1d3+4 nonlethal",
+            "crit": "×2"
+          },
+          {
+            "name": "Longbow",
+            "attack": "+3",
+            "damage": "1d8",
+            "crit": "×3"
+          }
+        ],
+        "prepared": [],
+        "conditions": [],
+        "uses": {
+          "Lay on Hands (1d6 hit points, 4/day) (Su)": {
+            "left": 4,
+            "max": 4,
+            "refresh": "daily"
+          },
+          "Smite Evil (1/day) (Su)": {
+            "left": 1,
+            "max": 1,
+            "refresh": "daily"
+          }
+        },
+        "overrides": []
+      },
+      {
+        "id": "mauve",
+        "role": "ally",
+        "name": "Mauve Half-Blooded",
+        "controller": "AI",
+        "portrait": "Party/Avatars/Mauve.png",
+        "sourceName": "Mauve Half-Blooded",
+        "ancestry": "half-elf (drow-descended) (Half Drow)",
+        "age": 22,
+        "appearance": {
+          "gender": "Female",
+          "age": "22",
+          "hair": "white",
+          "eyes": "violet",
+          "skin": "black",
+          "height": "5' 8\"",
+          "weight": "135 lb."
+        },
+        "deity": "Cayden Cailean",
+        "alignment": "Chaotic Good",
+        "level": 2,
+        "className": "Rogue (Unchained)",
+        "hp": 18,
+        "maxHp": 18,
+        "xp": 2000,
+        "ac": 18,
+        "touch": 14,
+        "flatFooted": 14,
+        "saves": {
+          "Fort": 1,
+          "Ref": 7,
+          "Will": 2
+        },
+        "initiative": 4,
+        "bab": 1,
+        "cmb": 3,
+        "cmd": 17,
+        "speedFeet": 30,
+        "baseSpeedFeet": 30,
+        "baselineLoad": {
+          "carried": "62.2",
+          "encumstr": "15",
+          "light": "66",
+          "medium": "133",
+          "heavy": "200",
+          "level": "Light Load"
+        },
+        "armorPenalty": 0,
+        "scores": {
+          "Strength": 14,
+          "Dexterity": 18,
+          "Constitution": 12,
+          "Intelligence": 17,
+          "Wisdom": 14,
+          "Charisma": 14
+        },
+        "languages": [
+          "Celestial",
+          "Common",
+          "Draconic",
+          "Dwarven",
+          "Elven"
+        ],
+        "feats": [
+          "Skill Focus (Stealth)",
+          "Weapon Finesse"
+        ],
+        "traits": [
+          "Armor Expert",
+          "Escaped Captive"
+        ],
+        "features": [
+          "Elf Blood",
+          "Half Drow",
+          "Trap Spotter (Ex)",
+          "Trapfinding +1",
+          "Dancing Lights (1/day)",
+          "Darkness (1/day)",
+          "Faerie Fire (1/day)",
+          "Sneak Attack (Unchained) +1d6",
+          "Evasion (Ex)",
+          "Elven Immunities - Sleep",
+          "Light Blindness (Ex)",
+          "Darkvision (60 feet)"
+        ],
+        "skills": {
+          "Acrobatics": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Appraise": {
+            "ranks": 2,
+            "total": 8,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Bluff": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Climb": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Diplomacy": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Disable Device": {
+            "ranks": 2,
+            "total": 12,
+            "trainedOnly": true,
+            "conditional": "Regular tools +10, masterwork +12 already included, improvised +8."
+          },
+          "Disguise": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Escape Artist": {
+            "ranks": 2,
+            "total": 10,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Fly": {
+            "ranks": 0,
+            "total": 4,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Handle Animal": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Heal": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Intimidate": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Knowledge (dungeoneering)": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": true,
+            "conditional": "Common facts DC 10 or lower only while untrained."
+          },
+          "Knowledge (local)": {
+            "ranks": 2,
+            "total": 8,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Linguistics": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Perception": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": false,
+            "conditional": "Trapfinding: +1 to locate traps"
+          },
+          "Ride": {
+            "ranks": 0,
+            "total": 4,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Sense Motive": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Sleight of Hand": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Spellcraft": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Stealth": {
+            "ranks": 2,
+            "total": 12,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Survival": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Swim": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Use Magic Device": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": true,
+            "conditional": ""
+          }
+        },
+        "attacks": [
+          {
+            "name": "Dagger",
+            "attack": "+5",
+            "damage": "1d4+2",
+            "crit": "19-20/×2"
+          },
+          {
+            "name": "Short sword",
+            "attack": "+5",
+            "damage": "1d6+2",
+            "crit": "19-20/×2",
+            "equipped": "mainhand"
+          },
+          {
+            "name": "Unarmed strike",
+            "attack": "+5",
+            "damage": "1d3+2 nonlethal",
+            "crit": "×2"
+          },
+          {
+            "name": "Shortbow",
+            "attack": "+5",
+            "damage": "1d6",
+            "crit": "×3"
+          }
+        ],
+        "prepared": [],
+        "conditions": [],
+        "uses": {
+          "Dancing Lights (1/day)": {
+            "left": 1,
+            "max": 1,
+            "refresh": "daily"
+          },
+          "Darkness (1/day)": {
+            "left": 1,
+            "max": 1,
+            "refresh": "daily"
+          },
+          "Faerie Fire (1/day)": {
+            "left": 1,
+            "max": 1,
+            "refresh": "daily"
+          }
+        },
+        "overrides": [
+          "Move both Knowledge (dungeoneering) ranks to Disable Device. Maintain 24 total ranks."
+        ]
+      },
+      {
+        "id": "quinn",
+        "role": "ally",
+        "name": "Quinn Cooper",
+        "controller": "AI",
+        "portrait": "Party/Avatars/Quinn.png",
+        "sourceName": "Quinn",
+        "ancestry": "human",
+        "age": 18,
+        "appearance": {
+          "gender": "Male",
+          "age": "18",
+          "hair": "Black",
+          "eyes": "Brown",
+          "skin": "Tan",
+          "height": "5' 10\"",
+          "weight": "160 lb."
+        },
+        "deity": "Nethys",
+        "alignment": "Neutral Good",
+        "level": 2,
+        "className": "Wizard",
+        "hp": 16,
+        "maxHp": 16,
+        "xp": 2000,
+        "ac": 13,
+        "touch": 13,
+        "flatFooted": 10,
+        "saves": {
+          "Fort": 3,
+          "Ref": 3,
+          "Will": 5
+        },
+        "initiative": 3,
+        "bab": 1,
+        "cmb": 3,
+        "cmd": 16,
+        "speedFeet": 30,
+        "baseSpeedFeet": 30,
+        "baselineLoad": {
+          "carried": "49.62",
+          "encumstr": "14",
+          "light": "58",
+          "medium": "116",
+          "heavy": "175",
+          "level": "Light Load"
+        },
+        "armorPenalty": 0,
+        "scores": {
+          "Strength": 14,
+          "Dexterity": 17,
+          "Constitution": 14,
+          "Intelligence": 18,
+          "Wisdom": 14,
+          "Charisma": 12
+        },
+        "languages": [
+          "Celestial",
+          "Common",
+          "Draconic",
+          "Dwarven",
+          "Elven"
+        ],
+        "feats": [
+          "Combat Casting",
+          "Magical Aptitude",
+          "Scribe Scroll"
+        ],
+        "traits": [
+          "Magic is Life",
+          "Resilient"
+        ],
+        "features": [
+          "Arcane Bond (Quarterstaff) (1/day) (Sp)",
+          "Cold weather outfit",
+          "Hand of the Apprentice (Su)"
+        ],
+        "skills": {
+          "Acrobatics": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Appraise": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Bluff": {
+            "ranks": 0,
+            "total": 1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Climb": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Diplomacy": {
+            "ranks": 0,
+            "total": 1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Disable Device": {
+            "ranks": 0,
+            "total": 1,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Disguise": {
+            "ranks": 0,
+            "total": 1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Escape Artist": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Fly": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Handle Animal": {
+            "ranks": 0,
+            "total": 1,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Heal": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Intimidate": {
+            "ranks": 0,
+            "total": 1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Knowledge (arcana)": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Knowledge (dungeoneering)": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Knowledge (engineering)": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Knowledge (history)": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Knowledge (nobility)": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Knowledge (planes)": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Linguistics": {
+            "ranks": 0,
+            "total": 4,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Perception": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Ride": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Sense Motive": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Sleight of Hand": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Spellcraft": {
+            "ranks": 2,
+            "total": 11,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Stealth": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Survival": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Swim": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Use Magic Device": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": true,
+            "conditional": ""
+          }
+        },
+        "attacks": [
+          {
+            "name": "Dagger",
+            "attack": "+3",
+            "damage": "1d4+2",
+            "crit": "19-20/×2"
+          },
+          {
+            "name": "Quarterstaff",
+            "attack": "+3",
+            "damage": "1d6+3",
+            "crit": "×2",
+            "equipped": "bothhands"
+          },
+          {
+            "name": "Light crossbow",
+            "attack": "+4",
+            "damage": "1d8",
+            "crit": "19-20/×2"
+          }
+        ],
+        "prepared": [
+          {
+            "name": "Burning Hands",
+            "level": "1",
+            "dc": "15",
+            "castsleft": "1",
+            "casterlevel": "2",
+            "save": "DC 15 Reflex half",
+            "duration": "instantaneous",
+            "range": "15 ft."
+          },
+          {
+            "name": "Detect Magic",
+            "level": "0",
+            "dc": "14",
+            "casterlevel": "2",
+            "save": "none",
+            "duration": "concentration, up to 1 min./level (D)",
+            "range": "60 ft."
+          },
+          {
+            "name": "Disrupt Undead",
+            "level": "0",
+            "dc": "14",
+            "casterlevel": "2",
+            "save": "none",
+            "duration": "instantaneous",
+            "range": "close (25 + 5 ft./2 levels)"
+          },
+          {
+            "name": "Mage Armor",
+            "level": "1",
+            "dc": "15",
+            "castsleft": "1",
+            "casterlevel": "2",
+            "save": "Will negates (harmless)",
+            "duration": "1 hour/level (D)",
+            "range": "touch"
+          },
+          {
+            "name": "Magic Missile",
+            "level": "1",
+            "dc": "15",
+            "castsleft": "1",
+            "casterlevel": "2",
+            "save": "none",
+            "duration": "instantaneous",
+            "range": "medium (100 + 10 ft./level)"
+          },
+          {
+            "name": "Prestidigitation",
+            "level": "0",
+            "dc": "14",
+            "casterlevel": "2",
+            "save": "see text",
+            "duration": "1 hour",
+            "range": "10 ft."
+          },
+          {
+            "name": "Read Magic",
+            "level": "0",
+            "dc": "14",
+            "casterlevel": "2",
+            "duration": "10 min./level",
+            "range": "personal"
+          }
+        ],
+        "conditions": [],
+        "uses": {
+          "Hand of the Apprentice": {
+            "left": 7,
+            "max": 7,
+            "refresh": "daily"
+          },
+          "Arcane Bond (Quarterstaff) (1/day) (Sp)": {
+            "left": 1,
+            "max": 1,
+            "refresh": "daily"
+          },
+          "Wand of magic missile": {
+            "left": 50,
+            "max": 50,
+            "refresh": "charges"
+          }
+        },
+        "overrides": [
+          "Universalist selected. No specialist spell slots or opposition schools."
+        ],
+        "arcaneSchool": "Universalist",
+        "oppositionSchools": [],
+        "schoolSlots": 0,
+        "bond": "Quarterstaff",
+        "levelOneBook": [
+          "Burning Hands",
+          "Endure Elements",
+          "Floating Disk",
+          "Grease",
+          "Identify",
+          "Mage Armor",
+          "Magic Missile",
+          "Ray of Enfeeblement",
+          "Shield"
+        ]
+      },
+      {
+        "id": "sonya",
+        "role": "ally",
+        "name": "Sonya of Sarenrae",
+        "controller": "AI",
+        "portrait": "Party/Avatars/Sonya.png",
+        "sourceName": "Sonya of Sarenrae",
+        "ancestry": "human",
+        "age": 18,
+        "appearance": {
+          "gender": "Female",
+          "age": "18",
+          "hair": "Strawberry",
+          "eyes": "Green",
+          "skin": "Pale",
+          "height": "5' 4\"",
+          "weight": "140 lb."
+        },
+        "deity": "Sarenrae",
+        "alignment": "Neutral Good",
+        "level": 2,
+        "className": "Cleric",
+        "hp": 18,
+        "maxHp": 18,
+        "xp": 2000,
+        "ac": 16,
+        "touch": 12,
+        "flatFooted": 14,
+        "saves": {
+          "Fort": 4,
+          "Ref": 2,
+          "Will": 7
+        },
+        "initiative": 2,
+        "bab": 1,
+        "cmb": 3,
+        "cmd": 15,
+        "speedFeet": 20,
+        "baseSpeedFeet": 30,
+        "baselineLoad": {
+          "carried": "74.5",
+          "encumstr": "14",
+          "light": "58",
+          "medium": "116",
+          "heavy": "175",
+          "level": "Medium Load"
+        },
+        "armorPenalty": -3,
+        "scores": {
+          "Strength": 14,
+          "Dexterity": 14,
+          "Constitution": 12,
+          "Intelligence": 14,
+          "Wisdom": 18,
+          "Charisma": 17
+        },
+        "languages": [
+          "Celestial",
+          "Common",
+          "Draconic"
+        ],
+        "feats": [
+          "Extra Channel",
+          "Selective Channeling"
+        ],
+        "traits": [
+          "Envoy of Healing",
+          "Merciful Scimitar"
+        ],
+        "features": [
+          "Aura (Ex)",
+          "Cleric Domain (Glory)",
+          "Cleric Domain (Sun)",
+          "Cold weather outfit",
+          "Spontaneous Casting",
+          "Cleric Channel Positive Energy 1d6 (8/day, DC 14) (Su)",
+          "Sun's Blessing (Su)"
+        ],
+        "skills": {
+          "Acrobatics": {
+            "ranks": 0,
+            "total": -1,
+            "trainedOnly": false,
+            "conditional": "Speed greater/less than 30 ft.: -4 to jump"
+          },
+          "Appraise": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Bluff": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Climb": {
+            "ranks": 0,
+            "total": -1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Diplomacy": {
+            "ranks": 2,
+            "total": 8,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Disable Device": {
+            "ranks": 0,
+            "total": -3,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Disguise": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Escape Artist": {
+            "ranks": 0,
+            "total": -1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Fly": {
+            "ranks": 0,
+            "total": -1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Handle Animal": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Heal": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Intimidate": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Knowledge (planes)": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Knowledge (religion)": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Linguistics": {
+            "ranks": 0,
+            "total": 2,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Perception": {
+            "ranks": 0,
+            "total": 4,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Ride": {
+            "ranks": 0,
+            "total": -1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Sense Motive": {
+            "ranks": 2,
+            "total": 9,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Sleight of Hand": {
+            "ranks": 0,
+            "total": -1,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Spellcraft": {
+            "ranks": 2,
+            "total": 7,
+            "trainedOnly": true,
+            "conditional": ""
+          },
+          "Stealth": {
+            "ranks": 0,
+            "total": -1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Survival": {
+            "ranks": 0,
+            "total": 4,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Swim": {
+            "ranks": 0,
+            "total": -1,
+            "trainedOnly": false,
+            "conditional": ""
+          },
+          "Use Magic Device": {
+            "ranks": 0,
+            "total": 3,
+            "trainedOnly": true,
+            "conditional": ""
+          }
+        },
+        "attacks": [
+          {
+            "name": "Scimitar",
+            "attack": "+3",
+            "damage": "1d6+2",
+            "crit": "18-20/×2",
+            "equipped": "mainhand"
+          },
+          {
+            "name": "Unarmed strike",
+            "attack": "+3",
+            "damage": "1d3+2 nonlethal",
+            "crit": "×2"
+          },
+          {
+            "name": "Light crossbow",
+            "attack": "+3",
+            "damage": "1d8",
+            "crit": "19-20/×2"
+          }
+        ],
+        "prepared": [
+          {
+            "name": "Bless",
+            "level": "1",
+            "dc": "15",
+            "castsleft": "1",
+            "casterlevel": "2",
+            "save": "none",
+            "duration": "1 min./level",
+            "range": "50 ft."
+          },
+          {
+            "name": "Create Water",
+            "level": "0",
+            "dc": "14",
+            "casterlevel": "2",
+            "save": "none",
+            "duration": "instantaneous",
+            "range": "close (25 + 5 ft./2 levels)"
+          },
+          {
+            "name": "Protection from Evil",
+            "level": "1",
+            "dc": "15",
+            "castsleft": "1",
+            "casterlevel": "2",
+            "save": "Will negates (harmless)",
+            "duration": "1 min./level (D)",
+            "range": "touch"
+          },
+          {
+            "name": "Purify Food and Drink",
+            "level": "0",
+            "dc": "14",
+            "casterlevel": "2",
+            "save": "DC 14 Will negates (object)",
+            "duration": "instantaneous",
+            "range": "10 ft."
+          },
+          {
+            "name": "Read Magic",
+            "level": "0",
+            "dc": "14",
+            "casterlevel": "2",
+            "duration": "10 min./level",
+            "range": "personal"
+          },
+          {
+            "name": "Shield of Faith",
+            "level": "1",
+            "dc": "15",
+            "castsleft": "1",
+            "casterlevel": "2",
+            "save": "Will negates (harmless)",
+            "duration": "1 min./level",
+            "range": "touch"
+          },
+          {
+            "name": "Sign of the Dawnflower",
+            "level": "0",
+            "dc": "14",
+            "casterlevel": "2",
+            "save": "none",
+            "duration": "1 hour/level",
+            "range": "medium (100 ft. + 10 ft./level)"
+          },
+          {
+            "name": "Sun Metal",
+            "level": "1",
+            "dc": "15",
+            "castsleft": "1",
+            "casterlevel": "2",
+            "save": "DC 15 Fortitude negates (object)",
+            "duration": "1 round/level (see text)",
+            "range": "touch"
+          }
+        ],
+        "conditions": [],
+        "uses": {
+          "Cleric Channel Positive Energy 1d6 (8/day, DC 14) (Su)": {
+            "left": 8,
+            "max": 8,
+            "refresh": "daily"
+          },
+          "Touch of Glory +2 (7/day) (Sp)": {
+            "left": 7,
+            "max": 7,
+            "refresh": "daily"
+          }
+        },
+        "overrides": [],
+        "domains": [
+          "Sun",
+          "Glory"
+        ]
+      }
+    ],
+    "lots": [
+      {
+        "id": "nuim-arrows",
+        "owner": "nuim",
+        "count": 40,
+        "unit": "Arrows",
+        "massHundredthsLbEach": 15
+      },
+      {
+        "id": "nuim-backpack",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Backpack",
+        "massHundredthsLbEach": 200
+      },
+      {
+        "id": "nuim-bedroll",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Bedroll",
+        "massHundredthsLbEach": 500
+      },
+      {
+        "id": "nuim-belt-pouch",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Belt pouch",
+        "massHundredthsLbEach": 50
+      },
+      {
+        "id": "nuim-blanket-winter",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Blanket, winter",
+        "massHundredthsLbEach": 300
+      },
+      {
+        "id": "nuim-cold-weather-outfit",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Cold weather outfit",
+        "massHundredthsLbEach": 700
+      },
+      {
+        "id": "nuim-flint-and-steel",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Flint and steel",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "nuim-holy-symbol-wooden-sarenrae",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Holy symbol, wooden (Sarenrae)",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "nuim-holy-text-sarenrae",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Holy text (Sarenrae)",
+        "massHundredthsLbEach": 100
+      },
+      {
+        "id": "nuim-longbow",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Longbow",
+        "massHundredthsLbEach": 300
+      },
+      {
+        "id": "nuim-soap",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Soap",
+        "massHundredthsLbEach": 50
+      },
+      {
+        "id": "nuim-torch",
+        "owner": "nuim",
+        "count": 5,
+        "unit": "Torch",
+        "massHundredthsLbEach": 100
+      },
+      {
+        "id": "nuim-trail-rations",
+        "owner": "nuim",
+        "count": 10,
+        "unit": "Trail rations",
+        "massHundredthsLbEach": 100
+      },
+      {
+        "id": "nuim-traveler-s-outfit",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Traveler's outfit",
+        "massHundredthsLbEach": 500
+      },
+      {
+        "id": "nuim-waterskin",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Waterskin",
+        "massHundredthsLbEach": 400
+      },
+      {
+        "id": "nuim-whetstone",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Whetstone",
+        "massHundredthsLbEach": 100
+      },
+      {
+        "id": "nuim-masterwork-breastplate",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Masterwork breastplate",
+        "massHundredthsLbEach": 3000
+      },
+      {
+        "id": "nuim-masterwork-greatsword",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Masterwork greatsword",
+        "massHundredthsLbEach": 800
+      },
+      {
+        "id": "nuim-potion-of-cure-light-wounds",
+        "owner": "nuim",
+        "count": 2,
+        "unit": "Potion of cure light wounds",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "nuim-potion-of-restoration-lesser",
+        "owner": "nuim",
+        "count": 1,
+        "unit": "Potion of restoration, lesser",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "nuim-gp",
+        "owner": "nuim",
+        "count": 50,
+        "unit": "gp",
+        "massHundredthsLbEach": 2
+      },
+      {
+        "id": "mauve-arrows",
+        "owner": "mauve",
+        "count": 20,
+        "unit": "Arrows",
+        "massHundredthsLbEach": 15
+      },
+      {
+        "id": "mauve-backpack-masterwork",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Backpack, masterwork",
+        "massHundredthsLbEach": 400
+      },
+      {
+        "id": "mauve-bedroll",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Bedroll",
+        "massHundredthsLbEach": 500
+      },
+      {
+        "id": "mauve-belt-pouch",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Belt pouch",
+        "massHundredthsLbEach": 50
+      },
+      {
+        "id": "mauve-chalk",
+        "owner": "mauve",
+        "count": 10,
+        "unit": "Chalk",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "mauve-dagger",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Dagger",
+        "massHundredthsLbEach": 100
+      },
+      {
+        "id": "mauve-short-sword",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Short sword",
+        "massHundredthsLbEach": 200
+      },
+      {
+        "id": "mauve-shortbow",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Shortbow",
+        "massHundredthsLbEach": 200
+      },
+      {
+        "id": "mauve-soap",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Soap",
+        "massHundredthsLbEach": 50
+      },
+      {
+        "id": "mauve-thieves-tools-masterwork",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Thieves' tools, masterwork",
+        "massHundredthsLbEach": 200
+      },
+      {
+        "id": "mauve-trail-rations",
+        "owner": "mauve",
+        "count": 10,
+        "unit": "Trail rations",
+        "massHundredthsLbEach": 100
+      },
+      {
+        "id": "mauve-waterskin",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Waterskin",
+        "massHundredthsLbEach": 400
+      },
+      {
+        "id": "mauve-masterwork-chain-shirt",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Masterwork chain shirt",
+        "massHundredthsLbEach": 2500
+      },
+      {
+        "id": "mauve-potion-of-cure-light-wounds",
+        "owner": "mauve",
+        "count": 2,
+        "unit": "Potion of cure light wounds",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "mauve-traveler-s-any-tool",
+        "owner": "mauve",
+        "count": 1,
+        "unit": "Traveler's any-tool",
+        "massHundredthsLbEach": 200
+      },
+      {
+        "id": "mauve-gp",
+        "owner": "mauve",
+        "count": 52,
+        "unit": "gp",
+        "massHundredthsLbEach": 2
+      },
+      {
+        "id": "mauve-sp",
+        "owner": "mauve",
+        "count": 8,
+        "unit": "sp",
+        "massHundredthsLbEach": 2
+      },
+      {
+        "id": "quinn-backpack",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Backpack",
+        "massHundredthsLbEach": 200
+      },
+      {
+        "id": "quinn-bedroll",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Bedroll",
+        "massHundredthsLbEach": 500
+      },
+      {
+        "id": "quinn-belt-pouch",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Belt pouch",
+        "massHundredthsLbEach": 50
+      },
+      {
+        "id": "quinn-blanket-winter",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Blanket, winter",
+        "massHundredthsLbEach": 300
+      },
+      {
+        "id": "quinn-cold-weather-outfit",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Cold weather outfit",
+        "massHundredthsLbEach": 700
+      },
+      {
+        "id": "quinn-crossbow-bolts",
+        "owner": "quinn",
+        "count": 20,
+        "unit": "Crossbow bolts",
+        "massHundredthsLbEach": 10
+      },
+      {
+        "id": "quinn-dagger",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Dagger",
+        "massHundredthsLbEach": 100
+      },
+      {
+        "id": "quinn-flint-and-steel",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Flint and steel",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "quinn-ink-black",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Ink, black",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "quinn-inkpen",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Inkpen",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "quinn-light-crossbow",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Light crossbow",
+        "massHundredthsLbEach": 400
+      },
+      {
+        "id": "quinn-quarterstaff",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Quarterstaff",
+        "massHundredthsLbEach": 400
+      },
+      {
+        "id": "quinn-soap",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Soap",
+        "massHundredthsLbEach": 50
+      },
+      {
+        "id": "quinn-spell-component-pouch",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Spell component pouch",
+        "massHundredthsLbEach": 200
+      },
+      {
+        "id": "quinn-trail-rations",
+        "owner": "quinn",
+        "count": 10,
+        "unit": "Trail rations",
+        "massHundredthsLbEach": 100
+      },
+      {
+        "id": "quinn-waterskin",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Waterskin",
+        "massHundredthsLbEach": 400
+      },
+      {
+        "id": "quinn-wizard-starting-spellbook",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Wizard Starting Spellbook",
+        "massHundredthsLbEach": 300
+      },
+      {
+        "id": "quinn-oil-of-shillelagh",
+        "owner": "quinn",
+        "count": 2,
+        "unit": "Oil of shillelagh",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "quinn-potion-of-aid",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Potion of aid",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "quinn-potion-of-cure-light-wounds",
+        "owner": "quinn",
+        "count": 2,
+        "unit": "Potion of cure light wounds",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "quinn-potion-of-restoration-lesser",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Potion of restoration, lesser",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "quinn-scroll-of-comprehend-languages-feather-f",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Scroll of comprehend languages, feather fall",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "quinn-wand-of-magic-missile",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "Wand of magic missile",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "quinn-gp",
+        "owner": "quinn",
+        "count": 80,
+        "unit": "gp",
+        "massHundredthsLbEach": 2
+      },
+      {
+        "id": "quinn-sp",
+        "owner": "quinn",
+        "count": 1,
+        "unit": "sp",
+        "massHundredthsLbEach": 2
+      },
+      {
+        "id": "sonya-backpack",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Backpack",
+        "massHundredthsLbEach": 200
+      },
+      {
+        "id": "sonya-bedroll",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Bedroll",
+        "massHundredthsLbEach": 500
+      },
+      {
+        "id": "sonya-belt-pouch",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Belt pouch",
+        "massHundredthsLbEach": 50
+      },
+      {
+        "id": "sonya-blanket-winter",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Blanket, winter",
+        "massHundredthsLbEach": 300
+      },
+      {
+        "id": "sonya-chain-shirt",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Chain shirt",
+        "massHundredthsLbEach": 2500
+      },
+      {
+        "id": "sonya-cold-weather-outfit",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Cold weather outfit",
+        "massHundredthsLbEach": 700
+      },
+      {
+        "id": "sonya-crossbow-bolts",
+        "owner": "sonya",
+        "count": 10,
+        "unit": "Crossbow bolts",
+        "massHundredthsLbEach": 10
+      },
+      {
+        "id": "sonya-flint-and-steel",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Flint and steel",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "sonya-holy-symbol-wooden-sarenrae",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Holy symbol, wooden (Sarenrae)",
+        "massHundredthsLbEach": 0
+      },
+      {
+        "id": "sonya-holy-text-sarenrae",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Holy text (Sarenrae)",
+        "massHundredthsLbEach": 100
+      },
+      {
+        "id": "sonya-light-crossbow",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Light crossbow",
+        "massHundredthsLbEach": 400
+      },
+      {
+        "id": "sonya-scimitar",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Scimitar",
+        "massHundredthsLbEach": 400
+      },
+      {
+        "id": "sonya-soap",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Soap",
+        "massHundredthsLbEach": 50
+      },
+      {
+        "id": "sonya-spell-component-pouch",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Spell component pouch",
+        "massHundredthsLbEach": 200
+      },
+      {
+        "id": "sonya-trail-rations",
+        "owner": "sonya",
+        "count": 10,
+        "unit": "Trail rations",
+        "massHundredthsLbEach": 100
+      },
+      {
+        "id": "sonya-traveler-s-outfit",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Traveler's outfit",
+        "massHundredthsLbEach": 500
+      },
+      {
+        "id": "sonya-waterskin",
+        "owner": "sonya",
+        "count": 1,
+        "unit": "Waterskin",
+        "massHundredthsLbEach": 400
+      },
+      {
+        "id": "sonya-gp",
+        "owner": "sonya",
+        "count": 23,
+        "unit": "gp",
+        "massHundredthsLbEach": 2
+      },
+      {
+        "id": "sonya-sp",
+        "owner": "sonya",
+        "count": 2,
+        "unit": "sp",
+        "massHundredthsLbEach": 2
+      }
+    ],
+    "pending": null,
+    "receipts": [],
+    "journal": [
+      "The four of you have come home after the rescue at Morrow Cut. The brass swallows are the town’s thanks."
+    ]
+  },
+  "gm": {
+    "truths": [
+      {
+        "id": "muster",
+        "source": "Campaign/GM.md",
+        "revision": 1
+      }
+    ],
+    "clocks": [],
+    "threads": [
+      "bridge",
+      "couriers",
+      "wayhouses"
+    ],
+    "awards": [],
+    "handoff": "Read Campaign/OPENING.md, Campaign/GM.md and Campaign/RELIC.md privately. No initiative, checks, equipment changes or elapsed time yet. Use the opening once.",
+    "settings": {
+      "version": 1,
+      "edition": "PF1e",
+      "campaign": "story-driven-sandbox",
+      "modes": [
+        "original",
+        "supplied-adventure",
+        "custom",
+        "mixed"
+      ],
+      "simulation": "narrative",
+      "control": {
+        "hero": "player",
+        "companions": "loyal-autonomous-with-orders",
+        "acquisition": [
+          "authored",
+          "generated",
+          "recruited"
+        ],
+        "nuim": "player",
+        "mauve": "ai",
+        "quinn": "ai",
+        "sonya": "ai"
+      },
+      "difficulty": {
+        "death": "standard",
+        "tactics": "competent",
+        "balance": "party-aware"
+      },
+      "allowedPacks": [
+        "core-pf1",
+        "unchained-rogue",
+        "portfolio-grants",
+        "bellwater-campaign"
+      ],
+      "approvedExceptions": [],
+      "adjudication": "rule-of-cool-with-disclosure",
+      "rollVisibility": "all-mechanics",
+      "playerDice": "physical-camera",
+      "cameraFallback": "manual-face",
+      "npcDice": "digital-audited",
+      "xp": {
+        "style": "hybrid",
+        "track": "medium",
+        "bonusPercentOfAPLPool": 25
+      },
+      "wealth": "heroic-above-guideline",
+      "resources": {
+        "arrows": true,
+        "rations": true,
+        "water": true,
+        "load": true,
+        "coinMass": true,
+        "light": true,
+        "components": true,
+        "fatigue": true,
+        "travel": true,
+        "time": true,
+        "weather": true,
+        "mounts": true,
+        "containers": true,
+        "currency": true,
+        "crafting": true
+      },
+      "presentation": {
+        "gridFeet": 5,
+        "mode": "isometric-2.5d",
+        "input": [
+          "voice",
+          "text"
+        ],
+        "cinematic": true,
+        "subtitles": true
+      },
+      "runtime": {
+        "bind": "127.0.0.1",
+        "lanOptIn": true,
+        "cloudEnabled": false,
+        "dailyLimitCents": 0,
+        "monthlyLimitCents": 0,
+        "retainCameraFrames": false,
+        "retainMicAudio": false,
+        "prefetchPaid": false,
+        "models": {
+          "local": null,
+          "premium": null
+        }
+      },
+      "campaignId": "bellwater",
+      "partyLockedAtStart": true,
+      "startLevel": 2,
+      "sourcePolicy": "Allow the exact imported choices, even from supplements. Enable additional books on request.",
+      "heroId": "nuim",
+      "pronunciation": {
+        "Nuim": "new 'EAM",
+        "Sonya": "Son 'ya"
+      },
+      "mode": "original",
+      "levelGoal": 20,
+      "defaultSlot": "daystar-one",
+      "gearPolicy": {
+        "targetPercent": [
+          150,
+          200
+        ],
+        "cap": false,
+        "signatureWeaponOutsideBudget": true,
+        "essentialsGuaranteed": true,
+        "scaleToCancelGear": false
+      }
+    },
+    "beliefs": {},
+    "plans": [],
+    "timeOrigin": "Homecoming, day 1, 18:00",
+    "relic": {
+      "stage": 0,
+      "offered": false,
+      "accepted": false,
+      "memories": []
+    },
+    "essentials": {
+      "grant": "bellwater-kit",
+      "status": "pending",
+      "replacements": []
+    },
+    "orders": {},
+    "bonds": "Party/Company.md"
+  }
+}

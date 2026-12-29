@@ -1,0 +1,408 @@
+{
+  "actor": {
+    "id": "nuim",
+    "role": "hero",
+    "name": "Nuim Daystar",
+    "controller": "human",
+    "portrait": "Party/Avatars/Nuim.png",
+    "sourceName": "Nuim Daystar (New 'EAM)",
+    "ancestry": "human",
+    "age": 18,
+    "appearance": {
+      "gender": "Male",
+      "age": "18",
+      "hair": "Blonde",
+      "eyes": "Blue",
+      "skin": "Tan",
+      "height": "6' 2\"",
+      "weight": "210 lb."
+    },
+    "deity": "Sarenrae",
+    "alignment": "Lawful Good",
+    "level": 2,
+    "className": "Paladin",
+    "hp": 24,
+    "maxHp": 24,
+    "xp": 2000,
+    "ac": 17,
+    "touch": 11,
+    "flatFooted": 16,
+    "saves": {
+      "Fort": 8,
+      "Ref": 4,
+      "Will": 8
+    },
+    "initiative": 1,
+    "bab": 2,
+    "cmb": 6,
+    "cmd": 17,
+    "speedFeet": 20,
+    "baseSpeedFeet": 30,
+    "baselineLoad": {
+      "carried": "92",
+      "encumstr": "18",
+      "light": "100",
+      "medium": "200",
+      "heavy": "300",
+      "level": "Light Load"
+    },
+    "armorPenalty": -3,
+    "scores": {
+      "Strength": 18,
+      "Dexterity": 12,
+      "Constitution": 14,
+      "Intelligence": 14,
+      "Wisdom": 14,
+      "Charisma": 17
+    },
+    "languages": [
+      "Celestial",
+      "Common",
+      "Draconic"
+    ],
+    "feats": [
+      "Power Attack -1/+2",
+      "Weapon Focus (Greatsword)"
+    ],
+    "traits": [
+      "Cleansing Light",
+      "Honest"
+    ],
+    "features": [
+      "Aura of Good (Ex)",
+      "Cold weather outfit",
+      "Lay on Hands (1d6 hit points, 4/day) (Su)",
+      "Detect Evil (At will) (Sp)",
+      "Smite Evil (1/day) (Su)"
+    ],
+    "skills": {
+      "Acrobatics": {
+        "ranks": 0,
+        "total": -2,
+        "trainedOnly": false,
+        "conditional": "Speed greater/less than 30 ft.: -4 to jump"
+      },
+      "Appraise": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Bluff": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Climb": {
+        "ranks": 0,
+        "total": 1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Diplomacy": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": false,
+        "conditional": "Honest: Additional +1 trait bonus to influence friendly or helpful creatures"
+      },
+      "Disable Device": {
+        "ranks": 0,
+        "total": -4,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Disguise": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Escape Artist": {
+        "ranks": 0,
+        "total": -2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Fly": {
+        "ranks": 0,
+        "total": -2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Handle Animal": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Heal": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Intimidate": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Knowledge (religion)": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Linguistics": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Perception": {
+        "ranks": 2,
+        "total": 4,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Ride": {
+        "ranks": 0,
+        "total": -2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Sense Motive": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Sleight of Hand": {
+        "ranks": 0,
+        "total": -2,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Spellcraft": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Stealth": {
+        "ranks": 0,
+        "total": -2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Survival": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Swim": {
+        "ranks": 0,
+        "total": 1,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Use Magic Device": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": true,
+        "conditional": ""
+      }
+    },
+    "attacks": [
+      {
+        "name": "Masterwork greatsword",
+        "attack": "+8",
+        "damage": "2d6+6",
+        "crit": "19-20/×2",
+        "equipped": "bothhands"
+      },
+      {
+        "name": "Unarmed strike",
+        "attack": "+6",
+        "damage": "1d3+4 nonlethal",
+        "crit": "×2"
+      },
+      {
+        "name": "Longbow",
+        "attack": "+3",
+        "damage": "1d8",
+        "crit": "×3"
+      }
+    ],
+    "prepared": [],
+    "conditions": [],
+    "uses": {
+      "Lay on Hands (1d6 hit points, 4/day) (Su)": {
+        "left": 4,
+        "max": 4,
+        "refresh": "daily"
+      },
+      "Smite Evil (1/day) (Su)": {
+        "left": 1,
+        "max": 1,
+        "refresh": "daily"
+      }
+    },
+    "overrides": []
+  },
+  "lots": [
+    {
+      "id": "nuim-arrows",
+      "owner": "nuim",
+      "count": 40,
+      "unit": "Arrows",
+      "massHundredthsLbEach": 15
+    },
+    {
+      "id": "nuim-backpack",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Backpack",
+      "massHundredthsLbEach": 200
+    },
+    {
+      "id": "nuim-bedroll",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Bedroll",
+      "massHundredthsLbEach": 500
+    },
+    {
+      "id": "nuim-belt-pouch",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Belt pouch",
+      "massHundredthsLbEach": 50
+    },
+    {
+      "id": "nuim-blanket-winter",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Blanket, winter",
+      "massHundredthsLbEach": 300
+    },
+    {
+      "id": "nuim-cold-weather-outfit",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Cold weather outfit",
+      "massHundredthsLbEach": 700
+    },
+    {
+      "id": "nuim-flint-and-steel",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Flint and steel",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "nuim-holy-symbol-wooden-sarenrae",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Holy symbol, wooden (Sarenrae)",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "nuim-holy-text-sarenrae",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Holy text (Sarenrae)",
+      "massHundredthsLbEach": 100
+    },
+    {
+      "id": "nuim-longbow",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Longbow",
+      "massHundredthsLbEach": 300
+    },
+    {
+      "id": "nuim-soap",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Soap",
+      "massHundredthsLbEach": 50
+    },
+    {
+      "id": "nuim-torch",
+      "owner": "nuim",
+      "count": 5,
+      "unit": "Torch",
+      "massHundredthsLbEach": 100
+    },
+    {
+      "id": "nuim-trail-rations",
+      "owner": "nuim",
+      "count": 10,
+      "unit": "Trail rations",
+      "massHundredthsLbEach": 100
+    },
+    {
+      "id": "nuim-traveler-s-outfit",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Traveler's outfit",
+      "massHundredthsLbEach": 500
+    },
+    {
+      "id": "nuim-waterskin",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Waterskin",
+      "massHundredthsLbEach": 400
+    },
+    {
+      "id": "nuim-whetstone",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Whetstone",
+      "massHundredthsLbEach": 100
+    },
+    {
+      "id": "nuim-masterwork-breastplate",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Masterwork breastplate",
+      "massHundredthsLbEach": 3000
+    },
+    {
+      "id": "nuim-masterwork-greatsword",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Masterwork greatsword",
+      "massHundredthsLbEach": 800
+    },
+    {
+      "id": "nuim-potion-of-cure-light-wounds",
+      "owner": "nuim",
+      "count": 2,
+      "unit": "Potion of cure light wounds",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "nuim-potion-of-restoration-lesser",
+      "owner": "nuim",
+      "count": 1,
+      "unit": "Potion of restoration, lesser",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "nuim-gp",
+      "owner": "nuim",
+      "count": 50,
+      "unit": "gp",
+      "massHundredthsLbEach": 2
+    }
+  ],
+  "origin": {
+    "file": "Nuim of Sarenrae.por",
+    "sha256": "06ea646b0615b886642819e69cbdd8a458d4b710371850cbfd6b4b5480ae508e"
+  }
+}

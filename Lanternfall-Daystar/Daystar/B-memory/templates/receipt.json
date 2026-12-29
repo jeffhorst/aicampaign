@@ -1,0 +1,22 @@
+{
+  "id": "r1",
+  "actor": "nuim",
+  "dice": [
+    20
+  ],
+  "faces": [
+    13
+  ],
+  "method": "manual",
+  "terms": [
+    {
+      "label": "Strength",
+      "value": 4,
+      "applied": true,
+      "source": "STR 18"
+    }
+  ],
+  "target": 12,
+  "total": 17,
+  "outcome": "Success"
+}

@@ -1,0 +1,408 @@
+{
+  "actor": {
+    "id": "mauve",
+    "role": "ally",
+    "name": "Mauve Half-Blooded",
+    "controller": "AI",
+    "portrait": "Party/Avatars/Mauve.png",
+    "sourceName": "Mauve Half-Blooded",
+    "ancestry": "half-elf (drow-descended) (Half Drow)",
+    "age": 22,
+    "appearance": {
+      "gender": "Female",
+      "age": "22",
+      "hair": "white",
+      "eyes": "violet",
+      "skin": "black",
+      "height": "5' 8\"",
+      "weight": "135 lb."
+    },
+    "deity": "Cayden Cailean",
+    "alignment": "Chaotic Good",
+    "level": 2,
+    "className": "Rogue (Unchained)",
+    "hp": 18,
+    "maxHp": 18,
+    "xp": 2000,
+    "ac": 18,
+    "touch": 14,
+    "flatFooted": 14,
+    "saves": {
+      "Fort": 1,
+      "Ref": 7,
+      "Will": 2
+    },
+    "initiative": 4,
+    "bab": 1,
+    "cmb": 3,
+    "cmd": 17,
+    "speedFeet": 30,
+    "baseSpeedFeet": 30,
+    "baselineLoad": {
+      "carried": "62.2",
+      "encumstr": "15",
+      "light": "66",
+      "medium": "133",
+      "heavy": "200",
+      "level": "Light Load"
+    },
+    "armorPenalty": 0,
+    "scores": {
+      "Strength": 14,
+      "Dexterity": 18,
+      "Constitution": 12,
+      "Intelligence": 17,
+      "Wisdom": 14,
+      "Charisma": 14
+    },
+    "languages": [
+      "Celestial",
+      "Common",
+      "Draconic",
+      "Dwarven",
+      "Elven"
+    ],
+    "feats": [
+      "Skill Focus (Stealth)",
+      "Weapon Finesse"
+    ],
+    "traits": [
+      "Armor Expert",
+      "Escaped Captive"
+    ],
+    "features": [
+      "Elf Blood",
+      "Half Drow",
+      "Trap Spotter (Ex)",
+      "Trapfinding +1",
+      "Dancing Lights (1/day)",
+      "Darkness (1/day)",
+      "Faerie Fire (1/day)",
+      "Sneak Attack (Unchained) +1d6",
+      "Evasion (Ex)",
+      "Elven Immunities - Sleep",
+      "Light Blindness (Ex)",
+      "Darkvision (60 feet)"
+    ],
+    "skills": {
+      "Acrobatics": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Appraise": {
+        "ranks": 2,
+        "total": 8,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Bluff": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Climb": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Diplomacy": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Disable Device": {
+        "ranks": 2,
+        "total": 12,
+        "trainedOnly": true,
+        "conditional": "Regular tools +10, masterwork +12 already included, improvised +8."
+      },
+      "Disguise": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Escape Artist": {
+        "ranks": 2,
+        "total": 10,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Fly": {
+        "ranks": 0,
+        "total": 4,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Handle Animal": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Heal": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Intimidate": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Knowledge (dungeoneering)": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": true,
+        "conditional": "Common facts DC 10 or lower only while untrained."
+      },
+      "Knowledge (local)": {
+        "ranks": 2,
+        "total": 8,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Linguistics": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Perception": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": false,
+        "conditional": "Trapfinding: +1 to locate traps"
+      },
+      "Ride": {
+        "ranks": 0,
+        "total": 4,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Sense Motive": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Sleight of Hand": {
+        "ranks": 2,
+        "total": 9,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Spellcraft": {
+        "ranks": 0,
+        "total": 3,
+        "trainedOnly": true,
+        "conditional": ""
+      },
+      "Stealth": {
+        "ranks": 2,
+        "total": 12,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Survival": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Swim": {
+        "ranks": 0,
+        "total": 2,
+        "trainedOnly": false,
+        "conditional": ""
+      },
+      "Use Magic Device": {
+        "ranks": 2,
+        "total": 7,
+        "trainedOnly": true,
+        "conditional": ""
+      }
+    },
+    "attacks": [
+      {
+        "name": "Dagger",
+        "attack": "+5",
+        "damage": "1d4+2",
+        "crit": "19-20/×2"
+      },
+      {
+        "name": "Short sword",
+        "attack": "+5",
+        "damage": "1d6+2",
+        "crit": "19-20/×2",
+        "equipped": "mainhand"
+      },
+      {
+        "name": "Unarmed strike",
+        "attack": "+5",
+        "damage": "1d3+2 nonlethal",
+        "crit": "×2"
+      },
+      {
+        "name": "Shortbow",
+        "attack": "+5",
+        "damage": "1d6",
+        "crit": "×3"
+      }
+    ],
+    "prepared": [],
+    "conditions": [],
+    "uses": {
+      "Dancing Lights (1/day)": {
+        "left": 1,
+        "max": 1,
+        "refresh": "daily"
+      },
+      "Darkness (1/day)": {
+        "left": 1,
+        "max": 1,
+        "refresh": "daily"
+      },
+      "Faerie Fire (1/day)": {
+        "left": 1,
+        "max": 1,
+        "refresh": "daily"
+      }
+    },
+    "overrides": [
+      "Move both Knowledge (dungeoneering) ranks to Disable Device. Maintain 24 total ranks."
+    ]
+  },
+  "lots": [
+    {
+      "id": "mauve-arrows",
+      "owner": "mauve",
+      "count": 20,
+      "unit": "Arrows",
+      "massHundredthsLbEach": 15
+    },
+    {
+      "id": "mauve-backpack-masterwork",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Backpack, masterwork",
+      "massHundredthsLbEach": 400
+    },
+    {
+      "id": "mauve-bedroll",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Bedroll",
+      "massHundredthsLbEach": 500
+    },
+    {
+      "id": "mauve-belt-pouch",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Belt pouch",
+      "massHundredthsLbEach": 50
+    },
+    {
+      "id": "mauve-chalk",
+      "owner": "mauve",
+      "count": 10,
+      "unit": "Chalk",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "mauve-dagger",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Dagger",
+      "massHundredthsLbEach": 100
+    },
+    {
+      "id": "mauve-short-sword",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Short sword",
+      "massHundredthsLbEach": 200
+    },
+    {
+      "id": "mauve-shortbow",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Shortbow",
+      "massHundredthsLbEach": 200
+    },
+    {
+      "id": "mauve-soap",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Soap",
+      "massHundredthsLbEach": 50
+    },
+    {
+      "id": "mauve-thieves-tools-masterwork",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Thieves' tools, masterwork",
+      "massHundredthsLbEach": 200
+    },
+    {
+      "id": "mauve-trail-rations",
+      "owner": "mauve",
+      "count": 10,
+      "unit": "Trail rations",
+      "massHundredthsLbEach": 100
+    },
+    {
+      "id": "mauve-waterskin",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Waterskin",
+      "massHundredthsLbEach": 400
+    },
+    {
+      "id": "mauve-masterwork-chain-shirt",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Masterwork chain shirt",
+      "massHundredthsLbEach": 2500
+    },
+    {
+      "id": "mauve-potion-of-cure-light-wounds",
+      "owner": "mauve",
+      "count": 2,
+      "unit": "Potion of cure light wounds",
+      "massHundredthsLbEach": 0
+    },
+    {
+      "id": "mauve-traveler-s-any-tool",
+      "owner": "mauve",
+      "count": 1,
+      "unit": "Traveler's any-tool",
+      "massHundredthsLbEach": 200
+    },
+    {
+      "id": "mauve-gp",
+      "owner": "mauve",
+      "count": 52,
+      "unit": "gp",
+      "massHundredthsLbEach": 2
+    },
+    {
+      "id": "mauve-sp",
+      "owner": "mauve",
+      "count": 8,
+      "unit": "sp",
+      "massHundredthsLbEach": 2
+    }
+  ],
+  "origin": {
+    "file": "Mauve Half-Blood.por",
+    "sha256": "44aed7cce0e27cf13e72572a823dcbff6cf8485ec5c9412dbb4b7f8692f05308"
+  }
+}

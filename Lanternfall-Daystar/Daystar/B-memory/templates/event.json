@@ -1,0 +1,18 @@
+{
+  "campaign": "demo",
+  "branch": "main",
+  "sequence": 1,
+  "command": "try-brace",
+  "kind": "check",
+  "atSeconds": 6,
+  "visibility": "player",
+  "recipients": [
+    "hero"
+  ],
+  "payload": {
+    "receipt": "r1"
+  },
+  "sources": [
+    "Scenario DC 12"
+  ]
+}

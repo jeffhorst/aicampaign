@@ -1,0 +1,16 @@
+{
+  "id": "upper",
+  "x": 0,
+  "y": 0,
+  "zFeet": 15,
+  "terrain": "wood",
+  "moveCost": 5,
+  "edges": [
+    {
+      "to": "stair",
+      "kind": "stair",
+      "blocked": false
+    }
+  ],
+  "revealed": true
+}

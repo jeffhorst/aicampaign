@@ -1,0 +1,24 @@
+{
+  "id": "rope-bridge",
+  "objective": "Secure the bridge",
+  "trigger": "First cart crosses",
+  "apl": 2,
+  "xpPool": 200,
+  "awardKey": "secure-bridge",
+  "actors": [
+    "nuim",
+    "mauve"
+  ],
+  "terrain": "ford",
+  "exits": [
+    "West path"
+  ],
+  "morale": "Workers scatter if endangered",
+  "alternatives": [
+    "Block traffic and stake the cable"
+  ],
+  "failure": "Lose the crossing until repaired",
+  "sources": [
+    "Example scenario, designed CR 1/2"
+  ]
+}

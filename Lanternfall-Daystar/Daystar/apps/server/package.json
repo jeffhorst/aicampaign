@@ -1,0 +1,25 @@
+{
+  "name": "@lanternfall/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/app.d.ts",
+      "default": "./dist/app.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@lanternfall/adapters": "*",
+    "@lanternfall/contracts": "*",
+    "@lanternfall/domain": "*",
+    "@lanternfall/gm": "*",
+    "@lanternfall/maps": "*",
+    "@lanternfall/pf1": "*",
+    "fastify": "^5.2.1"
+  }
+}
